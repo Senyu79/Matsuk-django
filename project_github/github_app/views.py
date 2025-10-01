@@ -1,3 +1,12 @@
-from django.shortcuts import render
+from django.shortcuts import render, HttpResponse
 
-# Create your views here.
+def root(request):
+    # request.method
+    # request.headers
+    # request.cookies
+    # if request.method == 'POST':
+    #     a = Product()
+    #     Product.save()
+    # elif request.method == 'GET':
+    #     return render('', {'products':Products.objects.all()})
+    test = request.GET['test']
